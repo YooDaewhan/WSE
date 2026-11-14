@@ -1,8 +1,7 @@
 /* ARENA — 버튜버 대전 · 인기투표 · 특별 초대석 (준비 중)
    투표 기능(하루 1 토큰) 붙이기 전, 콘텐츠 후보만 모아둔 곳.
-   홀로라이브 · 버튜버 씬에서 반응 좋았던 포맷을 WSE식으로 옮김
-   video = 참고한 원본(또는 클립) 유튜브 ID — 썸네일에만 씀 (링크 없음). 없으면 이모지로 대신함 */
-export const formats: { id: string; video?: string; emoji: string; label: string; origin: string; body: string }[] = [
+   홀로라이브 · 버튜버 씬에서 반응 좋았던 포맷을 WSE식으로 옮김 */
+export const formats: { id: string; emoji: string; label: string; origin: string; body: string }[] = [
   {
     id: "meeting",
     emoji: "☕",
@@ -12,7 +11,6 @@ export const formats: { id: string; video?: string; emoji: string; label: string
   },
   {
     id: "sports",
-    video: "Mm1m0E-yqe4",
     emoji: "🏁",
     label: "WSE 대운동회",
     origin: "hololive 運動会",
@@ -41,7 +39,6 @@ export const formats: { id: string; video?: string; emoji: string; label: string
   },
   {
     id: "kart",
-    video: "i9LftU0-VK4",
     emoji: "🏎️",
     label: "카트 · 테트리스 컵",
     origin: "Holo Mario Kart / Tetris 99 대회",
@@ -49,7 +46,6 @@ export const formats: { id: string; video?: string; emoji: string; label: string
   },
   {
     id: "quiz",
-    video: "nfpyqh93RoA",
     emoji: "❓",
     label: "멤버 상식 퀴즈쇼",
     origin: "hololive 퀴즈 합방",

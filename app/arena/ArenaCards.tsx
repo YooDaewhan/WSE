@@ -3,14 +3,11 @@ import { useRef, useState } from "react";
 import { formats } from "../data/arena";
 
 type Format = (typeof formats)[number];
-// 썸네일 없는 포맷은 이모지로 대신함
 function Thumb({ f, className }: { f: Format; className: string }) {
-  if (!f.video) return <span className={`${className} grid place-items-center bg-black/10 text-6xl`} aria-hidden="true">{f.emoji}</span>;
   // eslint-disable-next-line @next/next/no-img-element
-  return <img className={`${className} object-cover`} src={`https://i.ytimg.com/vi/${f.video}/hqdefault.jpg`} alt={`${f.origin} 참고 영상 썸네일`} loading="lazy" />;
+  return <img className={`${className} object-cover`} src={`/images/arena/${f.id}.webp`} alt="" loading="lazy" />;
 }
 
-// 유튜브로 보내지 않고 썸네일만 씀 — 누르면 팝업
 export default function ArenaCards() {
   const dialog = useRef<HTMLDialogElement>(null);
   const [cur, setCur] = useState<Format | null>(null);
