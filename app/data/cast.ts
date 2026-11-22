@@ -671,9 +671,27 @@ export const cast = [
     },
     content: villain2,
   },
+  {
+    ...{
+      name: "온스테이지",
+      realName: "미정",
+      emoji: "🎩",
+      role: "Ringmaster",
+      generation: "7기",
+      teamName: "빌런즈",
+      gradient: "from-red-700 via-rose-900 to-zinc-950",
+      birthplace: "빅탑 서커스",
+      partner: { name: "미정", animal: "미정", emoji: "❔" },
+      slug: "villain3",
+      href: "/services/generation8/villain3",
+      group: 8,
+      image: "/images/members/villain3.webp",
+      alternate: "/images/members/villain3.webp",
+    },
+    content: villain3,
+  },
   ...(
     [
-      ["villain3", "빌런 3(미정)", "🕷️", villain3],
       ["villain4", "빌런 4(미정)", "🎭", villain4],
     ] as const
   ).map(([slug, name, emoji, content]) => ({

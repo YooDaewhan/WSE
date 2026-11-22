@@ -283,10 +283,10 @@ export const directions: Record<string, ArtDirection> = {
     color: "#9fd6a8",
     secondary: "#1f3a26",
     motif: "03",
-    title: "미정,",
-    subtitle: "미정.",
+    title: "당신의 무대는,",
+    subtitle: "제가 만들어 드리지요.",
     chapter: "TBA",
-    action: "미정",
+    action: "무대에 오르기",
     effect: "veil",
   },
   villain4: {
