@@ -108,9 +108,9 @@ export const generations = [
     emoji: "🛡️",
     gradient: "from-blue-600 via-sky-600 to-cyan-500",
     theme: "질서 · Order",
-    tagline: "당신의 하트를 지켜 줄게요",
+    tagline: "당신의 하루에, 가장 가까운 경호.",
     description:
-      "순수한 분홍색 하트는 물들기 쉬워서, 우리가 당신을 지켜줄게요.",
+      "출근길부터 늦은 귀가까지. 세큐리티엑스의 여성 경호원이 당신과 보폭을 맞춥니다. 가끔 연인으로 오해받을 만큼 가까이.",
     href: "/services/generation7",
   },
   {

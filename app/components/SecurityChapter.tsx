@@ -77,7 +77,7 @@ export default function SecurityChapter() {
         </section>
 
         <section className="sx-team" aria-labelledby="sx-team-title">
-          <div className="sx-section-head"><span className="sx-kicker">YOUR BODYGUARDS</span><h2 id="sx-team-title">당신만을 위한 네 명.</h2><p>{content.philosophy}</p></div>
+          <div className="sx-section-head"><span className="sx-kicker">YOUR BODYGUARDS</span><h2 id="sx-team-title">당신 곁을 지키는 네 사람.</h2><p>{content.philosophy}</p><p>{content.attire}</p></div>
           <div className="sx-team-grid">
             {members.map((m) => {
               const d = directions[m.slug];
@@ -102,10 +102,7 @@ export default function SecurityChapter() {
             <h2>경호 계약서</h2>
             <p className="sx-parties"><b>갑</b> 당신 <span>♥</span> <b>을</b> 시큐리티엑스</p>
             <ol>
-              <li>을은 갑의 하트를 24시간 경호한다.</li>
-              <li>을은 갑의 하트가 검게 물들지 않도록 한다.</li>
-              <li>경호 기간은 정하지 않는다.</li>
-              <li>본 계약은 갑이 해지할 수 없다. 을도 하지 않는다.</li>
+              {content.contract.map((clause) => <li key={clause}>{clause}</li>)}
             </ol>
             <p className="sx-redacted">※ 을의 신원 및 경력 사항 — <i>████████████</i> <small>(기밀)</small></p>
             <blockquote>“{content.motto}”</blockquote>

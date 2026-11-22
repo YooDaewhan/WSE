@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격을 알립니다. 네비게이터는 팀의 방향을 결정하는 포지션입니다. 그 무게를 감당할 수 있다고 판단했습니다.",
     background: "네비게이터는 리더보다 한 발 앞서 가는 존재입니다. 리더가 결정을 내리기 전에 이미 경로를 계산해둔 사람. 차갑게 보일 수 있지만, 그 냉정함이 팀을 살립니다. 감정보다 방향을 먼저 생각하는 인물로 기획했습니다.",
     direction: "결정이 빠르고, 그 결정에 확신이 있어야 합니다. 길을 안내할 때는 명확하게. 모호한 표현은 네비게이터에게 맞지 않습니다. 단, 차갑게 보이지 않도록 팀원을 챙기는 작은 디테일을 항상 넣어주세요.",
-    closing: "당신이 이끄는 방향이 어디로 향할지 기대됩니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "길을 잃었던 순간",

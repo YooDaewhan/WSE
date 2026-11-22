@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -30,9 +31,10 @@ export const content: SecretContent = {
       "이 캐릭터는 목소리가 무기인 가수를 보며 시작됐습니다. 그 사람이 멋있어서 따라 불렀습니다. 저 사람은 목소리가 재능이구나, 내 목소리는 탁한데 그래도 열심히 연습하면 되겠지. 그렇게 내 장점을 묵살한 채 남의 재능을 흉내 내고 있었습니다. 온스테이지는 그런 사람에게 다가가 말합니다. 너의 재능은 다른 거다. 네가 유리한 곳에서 싸워라. 무대는 내가 만들어 주겠다.",
     direction:
       "겉은 품격 있는 서커스 단장입니다. 톱햇, 정장, 외눈 안경, 금시계. 실눈을 뜨고 늘 고고하게 내려다보며, 말투는 끝까지 정중합니다. 친절하지만 어딘가 무서워야 합니다. 갈 곳 없는 재능에게 음식을 사 주며 다가가고, 적은 보수로 큰 재능을 부리는 착취자처럼 보이는 것이 1차 인상입니다. 진짜 얼굴은 재능을 알아보는 눈입니다. 상대의 장점을 짚어 줄 때만 실눈 너머의 진심이 보이면 됩니다.",
-    closing:
-      "그리고 아무도 모르는 삐에로가 있습니다. 박수가 작아도 누구보다 벅찬 얼굴로 무대에 서는 사람. 남을 무대에 세우는 사람도, 사실은 무대를 사랑하는 한 명의 공연자입니다. 그 정체는 끝까지 아껴 주세요.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "스카우트의 진실",

@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "안녕하세요.",
     background: "대악마 아스모데우스가 모티브입니다. 따듯한 거짓말을 하는 악마입니다. 하지만 이것은 시청자를 위한 거짓말입니다. 티티는 당신이 상처받는것을 두고보지 않습니다. 그녀는 당신이 조금이라도 상처 받지 않기를 원합니다. 당신이 갈 수 없는 길이라면 상처받지 않도록 쉬운길로 인도합니다. 가능성이 적은 도전을 적극적으로 막습니다. 당신이 죽음으로 덤비면 미약하게나마 이길 수 있겟지만 그녀는 허락하지 않습니다. 항상 현실에 타협하려하고 쉬운길을 보여줍니다. 넘어지는 법을 모릅니다. 넘어지지 않기위해 걷지 않습니다. 늘 누워있거나 앉아있습니다.",
     direction: "따스하고 다정한 연기를 해주셔야합니다. 다만 성숙하지 못하고 어리광 부리는 느낌이 있어야합니다.",
-    closing: "어둠이 있어야 빛이 빛납니다. 당신이 그 어둠이어주세요.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "넘어진 적 없는 악마",

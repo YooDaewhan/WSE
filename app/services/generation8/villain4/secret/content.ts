@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -24,7 +25,9 @@ export type SecretContent = {
 };
 
 export const content: SecretContent = {
-  letter: { opening: "합격입니다.", background: "미정", direction: "미정", closing: "미정" },
+  letter: { opening: "합격입니다.", background: "미정", direction: "미정", closing: "역할을 맡아주셔서 감사합니다." },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     { label: "미정", emoji: "🔒", pages: [{ title: "미정", emoji: "🔒", body: "내용을 채워주세요." }] },
   ],

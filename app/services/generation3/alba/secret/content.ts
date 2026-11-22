@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격입니다.",
     background: "알바는 고깃집알바입니다. 토도로키 쇼토가 모티브입니다. 설거지와 숯갈이 불과 얼음. 알바썰만이 준비해주세요 짠내나게해주세요",
     direction: "추후추가",
-    closing: "시청자들이 공감되게 추후추가",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "아무에게도 말하지 않은 한 달",

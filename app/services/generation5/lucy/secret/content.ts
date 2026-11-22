@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "축하드립니다.",
     background: "타락천사 루시퍼가 모티브입니다. 천계에 있을때 포스포라 미카의 친구였습니다. 포스포라 미카를 구하려다 타락천사가 되었습니다.(사건미정). 그녀 역시 천계출신 답게 스스로를 몰아붙였지만 어느 순간 그래서는 안된다는 것을깨달았습니다. 불안에 스스로를 몰아 붙이는 시청자들에게 조금은 쉬어가도 된다고 말해주는역할입니다.",
     direction: "무엇이든 열심히 해야한다는것이 기본 모토이지만, 너무 스스로를 몰아붙인다고 생각하면 우회하는 모습을 보여야합니다.",
-    closing: "더 이상 무리해서 스스로를 태우지마.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "날개 색",

@@ -21,6 +21,7 @@ export type SecretContent = {
     direction: string;
     closing: string;
   };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -36,8 +37,10 @@ export const content: SecretContent = {
       "셀러브레이터는 팀의 정서적 중심입니다. 성과를 만드는 사람이 아니라 성과를 의미 있게 만드는 사람. 축하가 단순한 이벤트가 아니라 팀의 결속을 만드는 행위임을 보여주는 캐릭터로 기획했습니다. 밝지만 가볍지 않은 인물.",
     direction:
       "에너지는 넘치되, 진심이 느껴져야 합니다. 형식적인 축하가 아닌 진짜로 기뻐하는 사람. 다른 사람의 작은 것도 크게 기뻐할 수 있는 순수함을 유지하세요. 단, 그 이면에 자신만의 외로움이 있다는 것을 가끔 섬세하게 보여주세요.",
-    closing: "당신과 함께라면 모든 순간이 축제가 될 것 같습니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "'태양' 프로젝트",

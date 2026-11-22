@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격을 알립니다. 앵커는 팀에서 가장 흔들리지 않아야 하는 포지션입니다. 그 무게를 이해하시리라 믿습니다.",
     background: "앵커의 프로필은 물속으로 가라앉듯 거꾸로 되어있습니다. 하지만 자세히 보면 옷이나 머리카락의 흔들림이 평온하죠. 사실거꾸로 보이는 이유는 유저의 시선이 거꾸로이기 때문입니다. 유저는 사실 높은곳에서 투신하여 떨어지는중 앵커를 보게된것입니다. 앵커의 능력은 닻을 발에 거는것입니다. 부정적인 느낌이지만 바닥으로 떨어지는, 심해로 가라앚는 우리의 발에 닻을 묶어 반대로 즉 위로 끌어올리는 컨셉입니다.",
     direction: "무미건조한 시크하지만 귀여운타입이면 좋습니다. 설정은 시청자가 미래에 구해줄 아이입니다. 이 아이 역시 힘들어 몸을 던졋지만 시청자가 구해줬기때문에, 미래로 와서 시청자를 구하는컨셉",
-    closing: "거꾸로 있는건 내가 아니라 너야",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "거꾸로 있는건 내가 아니라 너야",

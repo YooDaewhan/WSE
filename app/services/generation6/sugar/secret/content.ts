@@ -21,6 +21,7 @@ export type SecretContent = {
     direction: string;
     closing: string;
   };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -34,9 +35,11 @@ export const content: SecretContent = {
     background:
       "살다 보면 정말 간절한 순간이 있습니다. 중요한 시험을 앞두고, 꼭 가고 싶었던 면접을 앞두고, 믿지도 않는 신에게까지 빌어 본 적 있지 않으신가요. \"인생에서 딱 한 번만, 이번만 도와주세요.\" 그럴 때 도라에몽처럼 딱 맞는 순간에 딱 맞는 도구를 꺼내 주는 조력자가 나타난다면 좋을 텐데. 그 바람에서 태어난 것이 슈거입니다. 노력만으로는 어쩔 수 없을 것 같은 위기의 순간에 바라게 되는 작은 요행. 슈거는 연구원처럼 의미심장하게 알약을 건네지만, 사실 그건 단순한 가짜약입니다. 그런데도 효과는 있습니다. 어렵게만 느껴지던 일이 약을 먹고 나면 왠지 해낼 수 있을 것 같아지니까요. 물론 그 힘은 처음부터 당신 안에 있던 것이지만요.",
     direction: "귀엽게",
-    closing: "미정",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
   /* 비밀 설정 — 챕터 카드 클릭 시 모달, 화살표로 페이지를 넘깁니다. image 에 경로를 넣으면 그림이 들어갑니다 */
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "과거사",

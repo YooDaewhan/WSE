@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격입니다. 위험을 두려워하지 않는 사람을 찾는 데 오래 걸렸습니다. 아니, 정확히는 두려워하면서도 뛰어드는 사람.",
     background: "관세음 보살이 모티브입니다. 관세음보살은 이름만 외우면 소원을 이루어준다고함. 컨셉은 진명을 세번 부르면 나타나 당신을 도와주는것. 주변에 내가 힘들때 아무 이유없이 당신을 도와줄 수 있는 존재입니다. 그런존재가 있나요?(없으니까 헬다이버로 대리만족)",
     direction: "쾌활한 체육계 포니테일 옆집누나 느낌으로 연기해주세요. 호탕하게 어깨동무하며 짜샤 하는느낌으로",
-    closing: "헬다이버는 정령중에 유일하게 선택되지 않는 정령입니다. -> 자신이 스스로 되는 정령입니다. 누군가가 울고있다면 아무 대가없이 지옥에라도 뛰어들수 있는사람 누군가의 헬다이버가 되어주세요.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "헬다이브",

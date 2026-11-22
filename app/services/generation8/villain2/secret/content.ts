@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -30,9 +31,10 @@ export const content: SecretContent = {
       "빌런즈는 전원 남자인데 여왕벌입니다. 드랙퀸 같은 차림과 말투로 처음엔 웃음을 줍니다. 그러나 이 캐릭터의 출발점은 \"꿈은 썩지 않는다\"라는 한마디입니다. 꿈을 잊고 사는 어른들에게, 나이가 몇이든 꿈을 꾼 지 얼마나 됐든 어릴 적 꿈은 그대로 있으니 언제든 다시 달리라는 이야기를 하고 싶었습니다. 꿈과 꿀은 발음이 비슷하고, 꿀은 수천 년이 지나도 썩지 않습니다. 그래서 여왕벌은 \"꿀은 썩지 않으니까\"라고 말합니다. 벌이 아니라 용사에게 하는 말입니다.",
     direction:
       "겉은 끼 넘치는 변태 여왕입니다. \"이런이런, 소방차는 빨간불에도 멈추지 않아 보이♥\" 같은 과장된 말투, 킹키부츠의 롤라 같은 당당함, 일벌들(시청자·멤버)을 쉬지 않고 부려 먹는 무임금 착취 콘셉트로 갑니다. 속은 빅맘과 유흥업소 마담의 결을 따릅니다. 카리스마 있고 무섭지만 사실은 모두의 어머니입니다. 벌이 꿈을 기억해 내는 순간에만 말투가 한 톤 내려갑니다. 그 한 톤 차이가 캐릭터의 전부입니다.",
-    closing:
-      "웃기려고 만든 캐릭터가 마지막에 울리는 구조입니다. 웃음 구간을 아끼지 말고 끝까지 가 주세요. 반전은 그 뒤에 와야 합니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "벌집의 비밀",

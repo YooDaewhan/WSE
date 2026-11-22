@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격을 축하드립니다. 마왕은 빌런즈의 얼굴이자, 이 기수의 이야기 전체를 등에 지는 자리입니다.",
     background: "히어로물에서 히어로가 마지막에 강해져 해피엔딩을 만들 수 있는 건, 끝까지 버텨 준 악당이 있기 때문입니다. 마왕은 그 악당입니다. 다만 아무도 모르게, 스스로 그 자리를 선택했을 뿐입니다. 인간을 위해 인간을 공격하고, 용사를 위해 용사를 짓밟는 마왕. 겉으로는 완벽한 악, 속으로는 누구보다 인간을 사랑하는 전직 용사입니다. 그는 백한 번째 마왕입니다. 백 번째 용사였던 백 번째 마왕을 쓰러뜨리고 그 자리에 앉은, 백한 번째 용사입니다.",
     direction: "겉은 위엄 있고 냉혹한 대마왕 톤입니다. 하지만 히어로(시청자, 다른 멤버)가 정말로 무너질 것 같은 순간에는 순간적으로 당황해 물러서는 허당 모먼트를 보여주세요. \"오, 오늘은 이쯤 해두지!\" 진심은 절대 말로 하지 않습니다. 행동과 타이밍으로만 새어 나와야 합니다.",
-    closing: "가장 미움받는 자리에서, 가장 많이 사랑하는 사람. 그것이 마왕입니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "선대 용사",

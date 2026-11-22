@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격입니다. 많이 힘드셨을 텐데, 여기까지 오신 것 자체가 이미 이 캐릭터입니다.",
     background: "폐급이병은 최저점에서 시작하는 성장형 캐릭터입니다. 시작이 화려하지 않아도, 출발선이 뒤에 있어도 결국 도달하는 사람. 군대라는 시스템 안에서 가장 낮은 위치에서 시작하는 '이병'의 이미지를 차용했지만, 그 끝은 누구보다 높이 올라갑니다.",
     direction: "초반에는 위축되어 있지만 당당한 내면이 느껴져야 합니다. 자기 비하와 자기 인식은 다릅니다. 자신의 위치를 알지만 그걸로 멈추지 않는 사람. 성장할 때마다 그 변화를 명확하게 보여주세요.",
-    closing: "당신의 성장이 많은 사람에게 용기가 될 것입니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "진짜 바닥",

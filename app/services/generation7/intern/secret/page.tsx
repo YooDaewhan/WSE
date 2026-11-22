@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Header from "../../../../components/Header";
+import ConceptGate from "../../../../components/ConceptGate";
 import "../../../../secret-noir.css";
 import {
   content,
@@ -31,7 +32,7 @@ const creator: SecretMeta = {
 
   managerName: "오세준",
   letterDate: "2025년 9월 1일",
-  unlockDate: "2026년 9월 1일",
+  unlockDate: "2028년 9월 1일",
 };
 
 /* 히어로 사진 — 예: "/images/secret/xxx.jpg". 비워두면 PHOTO 자리만 보입니다. */
@@ -56,11 +57,11 @@ type SecretMeta = {
    스타일: app/secret-noir.css
 ════════════════════════════════════════ */
 
-const LEVELS: { level: RequestLevel; sub: string }[] = [
-  { level: "필수", sub: "중요도 50% 이상" },
-  { level: "요청", sub: "중요도 30% 이하" },
-  { level: "권고", sub: "중요도 15% 이하" },
-  { level: "인식", sub: "중요도 5% 이하" },
+const LEVELS: { level: RequestLevel; sub: string; desc: string }[] = [
+  { level: "필수", sub: "중요도 50% 이상", desc: "설정상 필요합니다. 최대한 고려해주세요." },
+  { level: "요청", sub: "중요도 30% 이하", desc: "강제는 아닙니다. 이런 상황에선 보통 이렇게 해주세요." },
+  { level: "권고", sub: "중요도 15% 이하", desc: "추후 이벤트나 추가 설정이 있을 수도 있으니 이왕이면 언급해주세요." },
+  { level: "인식", sub: "중요도 5% 이하", desc: "이런 설정이 있구나 정도만 알고있어주세요." },
 ];
 
 function Txt({ text }: { text: string }) {
@@ -165,6 +166,7 @@ export default function Page() {
         precedence="default"
       />
       <Header />
+      <ConceptGate />
 
       <div className="bar mono">
         <span>
@@ -210,15 +212,25 @@ export default function Page() {
       <div className="row">
         <div className="mono">
           <u>01</u>
+          <b>매니저가 전하는 말</b>
+        </div>
+        <div className="cell">
+          {content.managerNote ? <Txt text={content.managerNote} /> : <p className="empty">없음</p>}
+        </div>
+      </div>
+
+      <div className="row">
+        <div className="mono">
+          <u>02</u>
           <b>캐릭터</b>
         </div>
         <div className="cell two">
           <div>
-            <h3 className="mono">WHY — 태어난 이유</h3>
+            <h3 className="mono">모티브</h3>
             <Fold text={content.letter.background} />
           </div>
           <div>
-            <h3 className="mono">HOW — 연기 디렉션</h3>
+            <h3 className="mono">연기 디렉션</h3>
             <Fold text={content.letter.direction} />
           </div>
         </div>
@@ -226,7 +238,7 @@ export default function Page() {
 
       <div className="row">
         <div className="mono">
-          <u>02</u>
+          <u>03</u>
           <b>
             아직 아무도
             <br />
@@ -242,17 +254,18 @@ export default function Page() {
 
       <div className="row">
         <div className="mono">
-          <u>03</u>
+          <u>04</u>
           <b>부탁드리는 것들</b>
         </div>
         <div className="cell">
           <div className="req">
-            {LEVELS.map(({ level, sub }) => {
+            {LEVELS.map(({ level, sub, desc }) => {
               const items = content.requests.filter((r) => r.level === level);
               return (
                 <div key={level}>
                   <b>{level}</b>
                   <small>{sub}</small>
+                  <p>{desc}</p>
                   <ul>
                     {items.length === 0 ? (
                       <li>없음</li>
@@ -269,7 +282,7 @@ export default function Page() {
 
       <div className="row">
         <div className="mono">
-          <u>04</u>
+          <u>05</u>
           <b>팬들에게 당신은</b>
         </div>
         <div className="cell two">

@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격입니다.",
     background: "페인 킬러는 다른 정령들과다르게 다른 세계관에서 온 신의 사자입니다.생긴것은 섬뜩하지만 신중에서 유일하게 인간에 친화적입니다. 사실 본인은 인간이란 존재에 별로 흥미가없지만 신이 인간을 돕기위해 보냈습니다. 시간이 지나며 인간을 알아갑니다. 페인킬러는 아픔을 잊게해줍니다. 단 잊게한느것이지 아픔을 치유해 주는것은 아닙니다.",
     direction: "이미 지나간 과거에 묶여있어도 송용없어 과거의 기억이 발목을 잡는다면 잊게해줄게 새롭게 아나가는거야. 기억은 좋으면서도 나쁠 수도 있고 잊고싶은 기억이지만, 중간에 가장 행복했던 기억이 끼어있을 수도있습니다.",
-    closing: "페인킬러를 능력을 너무 자주 이용하진 마세요. 좋은기억도 가져가 버릴수도있습니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "사실 고통을 느낌",

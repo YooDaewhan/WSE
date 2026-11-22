@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격을 진심으로 축하드립니다. 당신의 에너지가 오디션장에 들어온 순간부터 심사위원 전원이 같은 생각을 했습니다.",
     background: "이그나이터는 2기 스타터팩의 시동을 거는 역할입니다. 팀의 에너지 원천이자 시작점. 불꽃이라는 이미지는 강렬하지만 동시에 섬세합니다. 너무 크면 다 태워버리고, 너무 작으면 꺼집니다. 그 균형을 유지하는 점화자를 만들고 싶었습니다.",
     direction: "에너지는 높되, 산만하지 않아야 합니다. 집중된 열정. 팀원에게 에너지를 '전달'하는 사람입니다. 자신이 타오르는 것보다 상대방에게 불씨를 옮기는 장면을 더 자연스럽게 연기하세요. 혼자 빛나는 것보다 함께 빛나는 것에 더 기뻐하는 모습.",
-    closing: "당신이 붙인 불꽃이 팀 전체를 밝히길 기대합니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "꺼진 불꽃",

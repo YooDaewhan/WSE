@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격을 알립니다.",
     background: "히어로즈는 시청자들을 투영한 캐릭터입니다. 진부하고 가난한연기해주세요. 머리나쁜연기해주세요 추후추가",
     direction: "가난 서사 필요합니다. 알바 썰 많이알아두세요. 추후추가",
-    closing: "당신이 매일 그 자리에 있어주는 것만으로도 충분합니다. 추후추가",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "야간 카운터",

@@ -40,7 +40,7 @@ const gen: GenerationSecretPageData = {
 
   directorName: "오세준",
   noteDate: "2025년 9월 1일",
-  unlockDate: "2026년 9월 1일",
+  unlockDate: "2028년 9월 1일",
 
   ...content,
 };

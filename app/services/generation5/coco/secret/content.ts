@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "반갑습니다.",
     background: "악마 아자젤이 모티브입니다. 아자젤은 희생양이라는 설정이 있습니다. 인간에게 지식을 준 댓가로 벌은 받느것입니다. 우리의 코코는 악마에서 천사가된 컨셉입니다. 본래 악마였던 코코는 악마의 편안한만 안주하다 소중한 사람을 잃거나, 돌이킬수 없는 기회를 잃어 (사연 미정) 더 이상 눈먼 현실에 안주해서는 안된다는것을 깨닿고 스스로 날개를 자르고 천계로가 천사의 지위를 받습니다. 본래 악마의 편안함을 추구하던 성격에서 천사의 노력과 열정의 필요성을 어필하는 캐릭터여야합니다.",
     direction: "본성은 유약하고 쉽게 포기합니다. 하지만 그럴때마다 그래서는 안된다고 되뇌이며 스스로를 복돋는 모습을 보여주어야합니다.",
-    closing: "두번 다시 그렇게 어이없이 잃어버리진 않겠어.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "선택한 순간",

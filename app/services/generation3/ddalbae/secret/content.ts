@@ -16,6 +16,7 @@ export type RequestLevel = "인식" | "권고" | "요청" | "필수";
 
 export type SecretContent = {
   letter: { opening: string; background: string; direction: string; closing: string };
+  managerNote: string;
   classified: { label: string; emoji: string; pages: LorePage[] }[];
   requests: { text: string; level: RequestLevel }[];
   partnerSecret: { label: string; emoji: string; pages: LorePage[] }[];
@@ -28,8 +29,10 @@ export const content: SecretContent = {
     opening: "합격입니다. 오디션 내내 규칙을 어긴 건 알죠? 그래서 뽑았습니다.",
     background: "딸배는 반항이 목적이 아닌 반항아입니다. 시스템에 맞지 않아서 밖에 있는 사람. 나쁜 것이 아니라 다른 것. 그 차이를 보여주는 캐릭터입니다. 자유는 의지가 아닌 어쩔 수 없음에서 시작됐지만, 그 자유를 자신의 것으로 만든 사람.",
     direction: "반항은 에너지를 낭비하지 않습니다. 딸배의 반항은 조용하고 자연스럽습니다. 큰 소리를 내지 않아도 규칙 밖에 있는 것이 느껴지도록. 자유롭지만 무책임하지 않은 것이 핵심입니다.",
-    closing: "당신이 만드는 딸배의 자유가 어떤 모습일지 기대합니다.",
+    closing: "역할을 맡아주셔서 감사합니다.",
   },
+  /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
+  managerNote: "",
   classified: [
     {
       label: "지키고 싶었던 규칙",
