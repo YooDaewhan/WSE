@@ -36,7 +36,7 @@ const creator: SecretMeta = {
 };
 
 /* 히어로 사진 — 예: "/images/secret/xxx.jpg". 비워두면 PHOTO 자리만 보입니다. */
-const heroPhoto = "";
+const heroPhoto = "/images/secret/villain3/hero.webp";
 const fanPhoto = "";
 
 /* ── 시크릿 파일 타입 ── */
