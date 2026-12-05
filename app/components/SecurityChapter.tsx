@@ -115,6 +115,7 @@ export default function SecurityChapter() {
           <span>SECURITY X · WITH LOVE</span>
           <Link href="/services/generation8">다음 이야기 · 빌런즈 →</Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation7/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

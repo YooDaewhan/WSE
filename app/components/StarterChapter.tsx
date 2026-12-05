@@ -206,6 +206,7 @@ export default function StarterChapter() {
           <p>모험을 계속하시겠습니까?</p>
           <div><Link href="/services/generation3">▶ 예 <small>다음 이야기 · 히어로즈</small></Link><Link href="/services">아니오 <small>모든 이야기</small></Link></div>
         </nav>
+        <Link className="team-secret-link" href="/services/generation2/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

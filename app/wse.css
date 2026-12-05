@@ -1292,6 +1292,8 @@ summary:focus-visible {
   line-height: 1.9;
   color: #727b65;
 }
+.about-name { grid-template-columns: 1fr 1.6fr; }
+.about-name p + p { margin-top: 14px; }
 .about-links { display:flex; flex-wrap:wrap; gap:12px; }
 @keyframes turn {
   to {
@@ -2114,3 +2116,8 @@ html[data-motion="paused"] .interaction-flash {
   .rg-tabs { margin:0 -22px; } .rg-tabs button:nth-child(n+6) { display:none; }
   .rg-h2 { font-size:34px; } .rg-check { grid-template-columns:1fr 1fr; } .rg-check li { font-size:22px; }
 }
+
+/* 기수 페이지 맨 아래 — 기수 시크릿 페이지로 가는 작은 링크 */
+.team-secret-link { display: block; width: fit-content; margin: 24px auto 56px; font-size: 12px; letter-spacing: 0.12em; color: inherit; opacity: 0.55; text-decoration: none; border-bottom: 1px solid currentColor; transition: opacity 0.2s; }
+.team-secret-link:hover,
+.team-secret-link:focus-visible { opacity: 1; }

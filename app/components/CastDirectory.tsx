@@ -202,6 +202,11 @@ export default function CastDirectory({ group = 0 }: { group?: number }) {
               <strong>{next.teamName} ↗</strong>
             </Link>
           </nav>
+          {group <= 8 && (
+            <Link className="team-secret-link" href={`/services/generation${group}/secret`}>
+              비공개 페이지 →
+            </Link>
+          )}
         </main>
         <Footer />
       </div>

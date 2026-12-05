@@ -123,6 +123,7 @@ export default function DawnChapter() {
           <span>曉 · 새벽조</span>
           <Link href="/services/generation2">다음 이야기 · 스타터팩 →</Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation1/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

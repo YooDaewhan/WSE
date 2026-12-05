@@ -8,10 +8,10 @@
 import type { ProfileContent } from "../../generation8/mawang/content";
 
 export const content: ProfileContent = {
-  quote: "먼저 말씀드리자면, 사이코패스 아닙니다.",
+  quote: "먼저 말씀드리자면, 소시오패스 아닙니다.",
   /* 대사 — 카드를 누를 때마다 다음 대사로 넘어갑니다 (/images/members/parkil.png, parkil-2.png ...) */
   lines: [
-    "먼저 말씀드리자면, 사이코패스 아닙니다.",
+    "먼저 말씀드리자면, 소시오패스 아닙니다.",
     "겸손은 잠시 내려놓으셔도 좋습니다.",
     "기왕 좋은 걸 가지고 태어났다면, 뽐내야 하지 않겠습니까.",
     "저는 그 결과를 알아봐 주는 사람이 되고 싶습니다.",

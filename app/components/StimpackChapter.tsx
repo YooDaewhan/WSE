@@ -123,6 +123,7 @@ export default function StimpackChapter() {
           <span>THE END… ?</span>
           <Link href="/services/generation7">다음 상영작 · 시큐리티엑스 →</Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation6/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

@@ -1,5 +1,13 @@
 export type NewsCategory = "공지" | "모집" | "뉴스" | "굿즈" | "FAQ";
-export const news: { slug: string; category: NewsCategory; title: string; body: string[]; author?: string; date?: string; group?: number }[] = [
+export const news: {
+  slug: string;
+  category: NewsCategory;
+  title: string;
+  body: string[];
+  author?: string;
+  date?: string;
+  group?: number;
+}[] = [
   {
     slug: "faq2",
     category: "FAQ",
@@ -34,7 +42,7 @@ export const news: { slug: string; category: NewsCategory; title: string; body: 
     title: "모집요강 - 박일",
     author: "박일",
     body: [
-      "안녕하세요, 매니저 박일입니다. 먼저 말씀드리자면, 사이코패스 아닙니다.",
+      "안녕하세요, 매니저 박일입니다. 먼저 말씀드리자면, 소시오패스 아닙니다.",
       "이번 0기 새벽조 · 1기 스타터팩 모집에서 저는 여러분이 지금 가지고 있는 것을 보고자 합니다. 가능성보다는 이미 갖춘 실력, 앞으로의 약속보다는 지금 보여줄 수 있는 결과물입니다.",
       "좋아하는 일이 생기고 꿈이 생겼다면, 그것을 위해 노력하고 많은 시간을 공들여 왔을 것입니다. 그 과정이 결코 쉽지 않다는 것을 저는 누구보다 잘 알고 있습니다. 남들보다 조금 더 잘하기 위해 쌓아 온 시간은 결과물에 고스란히 남습니다. 저는 그 결과를 알아봐 주는 사람이 되고 싶습니다.",
       "타고난 것도 마찬가지입니다. 타고난 재능, 타고난 목소리, 타고난 피지컬. 기왕 남들보다 좋은 것을 가지고 태어났다면 감출 이유가 없습니다. 뽐내야 하지 않겠습니까. 타고난 것을 알아보고 갈고닦아 온 것 역시 분명한 실력입니다.",

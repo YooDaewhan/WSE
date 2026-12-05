@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Header from "../../../components/Header";
+import ConceptGate from "../../../components/ConceptGate";
 import "../../../secret-noir.css";
 import { content, type RequestLevel } from "./content";
 
@@ -128,6 +129,7 @@ export default function Page() {
         precedence="default"
       />
       <Header />
+      <ConceptGate />
 
       <div className="bar mono">
         <span>

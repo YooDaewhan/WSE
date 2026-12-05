@@ -203,6 +203,7 @@ export default function RescueChapter() {
           <blockquote>“{content.motto}”</blockquote>
           <Link href="/services/generation5"><span className="rs-exit-sign">→ EXIT</span><small>다음 이야기 · 이퀴녹스</small></Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation4/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

@@ -53,9 +53,7 @@ export const content: ProfileContent = {
 
   /* 파트너 설정 — 그림/이름 클릭 시 뜨는 팝업. 자유롭게 고치고 늘리세요 */
   partnerLore: [
-    { image: "/images/starterpack/lore/igniter-partner-1.webp", emoji: "✨", title: "설정 1", body: "내용을 채워주세요." },
-    { image: "/images/starterpack/lore/igniter-partner-2.webp", emoji: "✨", title: "설정 2", body: "내용을 채워주세요." },
-  ],
+    { image: "/images/starterpack/lore/igniter-partner-1.webp", emoji: "✨", title: "설정 1", body: "내용을 채워주세요." },  ],
 
   /* 출생지 설정 — 그림/이름 클릭 시 뜨는 팝업. 자유롭게 고치고 늘리세요 */
   birthplaceLore: [

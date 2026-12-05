@@ -144,6 +144,7 @@ export default function EquinoxChapter() {
           <span>◐ · 이퀴녹스</span>
           <Link href="/services/generation6">다음 이야기 · 스팀팩 →</Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation5/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

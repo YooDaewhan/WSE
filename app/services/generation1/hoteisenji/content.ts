@@ -31,8 +31,8 @@ export const content: ProfileContent = {
     "그냥가라.. 다친다..",
   ],
   shortBio: "어이 조무래기들 모여서 뭣들하는거야. 조용히 아침이나 기다리라고",
-  partnerDesc: "힘없는 민초",
-  birthplaceDesc: "기밀",
+  partnerDesc: "미정",
+  birthplaceDesc: "미정",
 
   /* 파트너 설정 — 그림/이름 클릭 시 뜨는 팝업. 자유롭게 고치고 늘리세요 */
   partnerLore: [
@@ -47,7 +47,7 @@ export const content: ProfileContent = {
     { emoji: "📍", title: "설정 2", body: "내용을 채워주세요." },
     { emoji: "📍", title: "설정 3", body: "내용을 채워주세요." },
   ],
-  fullBio: "기밀",
+  fullBio: "미정",
   hiddenStory:
     "파계승이 부순 것들 중 가장 오래된 것은 자기 자신에게 세웠던 약속이다. '절대 타협하지 않겠다'는 그 맹세는, 어느 날 밤 말없이 깨어졌다. 무엇을 위해서였는지, 그는 아직도 스스로에게 말하지 못한다. 혁명가의 가장 큰 적은 낡은 세계가 아니라, 자신이 혁명하지 못한 내면이라는 것을 그는 알고 있다. 파계(破戒) — 그가 부순 계율 중 하나는 남들 것이 아니었다.",
 };

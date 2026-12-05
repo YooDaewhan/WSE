@@ -12,7 +12,7 @@ import {
 } from "./content";
 
 /* ──────────────────────────────────────────
-   딸배(미정) — 시크릿
+   백수(미정) — 시크릿
 
    이 페이지는 완전히 독립적입니다.
    여기 있는 데이터·레이아웃·연출을 마음대로 고쳐도
@@ -23,7 +23,7 @@ const slug = "ddalbae";
 const profileHref = "/services/generation3/ddalbae";
 
 const creator: SecretMeta = {
-  name: "딸배(미정)",
+  name: "백수(미정)",
   emoji: "🚬",
   role: "Rebel",
   generation: "2기",

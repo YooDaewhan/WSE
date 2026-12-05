@@ -163,8 +163,8 @@ export const cast = [
       generation: "0기",
       teamName: "새벽조",
       gradient: "from-indigo-600 via-violet-600 to-purple-700",
-      birthplace: "HBD",
-      partner: { name: "Bro", animal: "여우", emoji: "🦊" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "honggildong",
       href: "/services/generation1/honggildong",
       group: 1,
@@ -182,8 +182,8 @@ export const cast = [
       generation: "0기",
       teamName: "새벽조",
       gradient: "from-indigo-600 via-violet-600 to-purple-700",
-      birthplace: "미정",
-      partner: { name: "내서", animal: "올빼미", emoji: "🦉" },
+      birthplace: "경남 김해",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "naesi",
       href: "/services/generation1/naesi",
       group: 1,
@@ -201,8 +201,8 @@ export const cast = [
       generation: "0기",
       teamName: "새벽조",
       gradient: "from-indigo-600 via-violet-600 to-purple-700",
-      birthplace: "강원도 춘천시",
-      partner: { name: "깨비", animal: "너구리", emoji: "🦝" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "dokkaebi",
       href: "/services/generation1/dokkaebi",
       group: 1,
@@ -214,14 +214,14 @@ export const cast = [
   {
     ...{
       name: "호테이센지",
-      realName: "고등관",
+      realName: "",
       emoji: "🔥",
       role: "Breaker",
       generation: "0기",
       teamName: "새벽조",
       gradient: "from-indigo-600 via-violet-600 to-purple-700",
       birthplace: "총독부(주장)",
-      partner: { name: "조무래기", animal: "인간", emoji: "🐯" },
+      partner: { name: "조무래기", animal: "미정", emoji: "🐯" },
       slug: "hoteisenji",
       href: "/services/generation1/hoteisenji",
       group: 1,
@@ -275,7 +275,7 @@ export const cast = [
   {
     ...{
       name: "셀러브레이터",
-      realName: "이하은",
+      realName: "토오루 유니콧",
       emoji: "🎉",
       role: "Celebrator",
       generation: "1기",
@@ -300,8 +300,8 @@ export const cast = [
       generation: "2기",
       teamName: "히어로즈",
       gradient: "from-emerald-500 via-teal-600 to-cyan-700",
-      birthplace: "경상남도 창원시",
-      partner: { name: "알밤이", animal: "다람쥐", emoji: "🐿️" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "alba",
       href: "/services/generation3/alba",
       group: 3,
@@ -319,8 +319,8 @@ export const cast = [
       generation: "2기",
       teamName: "히어로즈",
       gradient: "from-emerald-500 via-teal-600 to-cyan-700",
-      birthplace: "대구광역시",
-      partner: { name: "편순이", animal: "펭귄", emoji: "🐧" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "pyeondori",
       href: "/services/generation3/pyeondori",
       group: 3,
@@ -331,15 +331,15 @@ export const cast = [
   },
   {
     ...{
-      name: "딸배(미정)",
+      name: "백수(미정)",
       realName: "윤재희",
       emoji: "🚬",
       role: "Rebel",
       generation: "2기",
       teamName: "히어로즈",
       gradient: "from-emerald-500 via-teal-600 to-cyan-700",
-      birthplace: "제주특별자치도",
-      partner: { name: "딸콩이", animal: "제비", emoji: "🐦" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "ddalbae",
       href: "/services/generation3/ddalbae",
       group: 3,
@@ -357,8 +357,8 @@ export const cast = [
       generation: "2기",
       teamName: "히어로즈",
       gradient: "from-emerald-500 via-teal-600 to-cyan-700",
-      birthplace: "충청북도 청주시",
-      partner: { name: "폐리", animal: "달팽이", emoji: "🐌" },
+      birthplace: "미정",
+      partner: { name: "미정", animal: "미정", emoji: "" },
       slug: "pyegeubibyeong",
       href: "/services/generation3/pyegeubibyeong",
       group: 3,
@@ -775,7 +775,9 @@ export type CastMember = (typeof cast)[number];
 
 /* 이름 옆 크레딧 — 스타터팩·레스큐팩·스팀팩은 "역 이름", 새벽조는 이름만, 나머지는 "·이름" */
 export const credit = (m: { group: number; realName: string }) =>
-  !m.realName
+  m.group === 1 && !m.realName
+    ? "역"
+    : !m.realName
     ? ""
     : [2, 4, 6].includes(m.group)
     ? `역 ${m.realName}`

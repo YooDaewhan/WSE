@@ -35,9 +35,8 @@ export const content: ProfileContent = {
     "꿈에서도 너를 지키마.",
   ],
   shortBio: "갓과 도포가 어울리는 다정한 도깨비. 오래된 부지깽이에서 나타나, 누군가의 곁을 지키고 있습니다.",
-  partnerDesc: "오래된 부지깽이를 간직한, 그가 지키는 사람.",
-  birthplaceDesc:
-    "호수와 산이 어우러진 자연 속에서 자유분방한 영혼이 자라났다.",
+  partnerDesc: "미정",
+  birthplaceDesc: "미정",
 
   /* 파트너 설정 — 그림/이름 클릭 시 뜨는 팝업. 자유롭게 고치고 늘리세요 */
   partnerLore: [

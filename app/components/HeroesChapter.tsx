@@ -22,10 +22,10 @@ const plain = (name: string) => name.replace("(미정)", "");
 
 /* 1화의 그들 — 별볼일없는 첫 등장 */
 export const firstEpisode: Record<string, { job: string; line: string }> = {
-  alba: { job: "고깃집 알바생", line: "불판 갈아드릴게요~" },
-  pyeondori: { job: "편의점 야간 알바생", line: "봉투 필요하세요?" },
-  ddalbae: { job: "배달 알바생", line: "문 앞에 두고 갈게요!" },
-  pyegeubibyeong: { job: "어리숙한 이등병", line: "이, 이병! 잘 못 들었습니다!" },
+  alba: { job: "미정", line: "미정" },
+  pyeondori: { job: "미정", line: "미정" },
+  ddalbae: { job: "미정", line: "미정" },
+  pyegeubibyeong: { job: "미정", line: "미정" },
 };
 
 const acts = [
@@ -130,6 +130,7 @@ export default function HeroesChapter() {
           <span>↑ · 히어로즈</span>
           <Link href="/services/generation4">다음 이야기 · 레스큐팩 →</Link>
         </nav>
+        <Link className="team-secret-link" href="/services/generation3/secret">비공개 페이지 →</Link>
       </main>
       <Footer />
     </div>

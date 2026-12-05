@@ -25,7 +25,7 @@ export type SecretContent = {
 };
 
 export const content: SecretContent = {
-  letter: { opening: "합격입니다.", background: "미정", direction: "미정", closing: "역할을 맡아주셔서 감사합니다." },
+  letter: { opening: "인삿말(미정)", background: "미정", direction: "미정", closing: "역할을 맡아주셔서 감사합니다." },
   /* 매니저가 전하는 말 — 비워두면 "없음"으로 보입니다. */
   managerNote: "",
   classified: [
