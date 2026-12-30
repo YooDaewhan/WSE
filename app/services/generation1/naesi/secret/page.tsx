@@ -128,7 +128,6 @@ function Chapters({
           <div className="pages">
             {c.pages.map((p, j) => (
               <div key={j} style={{ display: "contents" }}>
-                {p.image ? <Shot src={p.image} /> : null}
                 <h4>{p.title}</h4>
                 <Txt text={p.body} />
               </div>
