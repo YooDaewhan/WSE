@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: { default: "WSE — 버튜버 모집 · 버추얼 스트리머 스튜디오 | We Start Evening", template: "%s | WSE" },
   description: `서로 다른 세계에서 만나, 당신의 저녁을 함께하는 버추얼 크리에이터 WSE. 함께할 신인 버튜버를 모집합니다. ${JOB_LINE}`,
   keywords: KEYWORDS,
+  verification: { google: "TPxgwnldz7AxLDbeiS8XFTKPWUw7ih4emVMIIPnKdXs" },
   alternates: { canonical: "./" },
   openGraph: { type: "website", siteName: "WSE", locale: "ko_KR", url: "./" },
   twitter: { card: "summary_large_image" },
