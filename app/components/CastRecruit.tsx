@@ -62,7 +62,7 @@ export default function CastRecruit({ slug }: { slug: string }) {
     <div className="wse-site">
       <Header />
       <main id="main" className="updates-page section-shell">
-        <h1 className="sr-only">{c.name} 버추얼 스트리머 모집</h1>
+        <h1 className="sr-only">{c.name} 버튜버 모집</h1>
         <article className="cast-wiki">
           <Link className="news-back" href={post ? `/news/${post}` : "/news"}>← 모집 글</Link>
             <table className="cast-infobox" style={t?.style}>

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const entry = news.find((item) => item.slug === slug);
   if (!entry) return { title: "소식을 찾을 수 없습니다" };
   const lead = entry.body[0].replaceAll("~~", "").replace(/\s+/g, " ").slice(0, 90);
-  return { title: entry.title, description: entry.category === "모집" ? `${lead} ${JOB_LINE}` : lead };
+  return { title: entry.group ? `버튜버 모집 — ${entry.title}` : entry.title, description: entry.category === "모집" ? `${lead} ${JOB_LINE}` : lead };
 }
 export default async function NewsDetail({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
