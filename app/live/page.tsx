@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+export const metadata = { title: "라이브", description: "WSE 버추얼 스트리머의 라이브 방송을 만나보세요." };
 export default function Live() {
   return (
     <div className="wse-site">

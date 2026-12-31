@@ -216,6 +216,7 @@ export default function CastDirectory({ group = 0 }: { group?: number }) {
     <div className="wse-site">
       <Header />
       <main id="main">
+        <h1 className="sr-only">WSE 캐스트</h1>
         <CastCanvas />
       </main>
     </div>

@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { EMAIL } from "../data/site";
 export default function Contact() {
   const [saved, setSaved] = useState(false);
   return (
@@ -23,8 +24,8 @@ export default function Contact() {
               WSE와 함께 만들고 싶은 이야기를 정리해 주세요.
             </p>
             <p className="contact-note mt-8">
-              공식 문의 채널은 준비 중입니다. 아래 양식은 문의 초안을 기기에
-              저장하며, WSE에 전송되지는 않습니다.
+              문의와 지원은 <a className="underline" href={`mailto:${EMAIL}`}>{EMAIL}</a> 으로
+              보내주세요. 양식은 문의 초안을 기기에 저장하며, 자동으로 전송되지는 않습니다.
             </p>
           </div>
           <form
@@ -74,8 +75,8 @@ export default function Contact() {
             </button>
             {saved && (
               <p role="status" className="form-status">
-                문의 초안 다운로드를 시작했습니다. 실제 문의는 아직 전송되지
-                않았습니다.
+                문의 초안 다운로드를 시작했습니다. 아직 전송되지 않았으니{" "}
+                <a href={`mailto:${EMAIL}`}>{EMAIL}</a> 으로 보내주세요.
               </p>
             )}
           </form>

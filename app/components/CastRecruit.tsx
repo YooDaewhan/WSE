@@ -5,6 +5,7 @@ import Footer from "./Footer";
 import type { CSSProperties } from "react";
 import { cast } from "../data/cast";
 import { news } from "../data/news";
+import { EMAIL } from "../data/site";
 
 /* 멤버별 지원 요건 — [항목, 내용] 순서대로 정보 상자에 나옵니다. 없으면 "미정" */
 const wanted: Record<string, [string, string][]> = {
@@ -61,6 +62,7 @@ export default function CastRecruit({ slug }: { slug: string }) {
     <div className="wse-site">
       <Header />
       <main id="main" className="updates-page section-shell">
+        <h1 className="sr-only">{c.name} 버추얼 스트리머 모집</h1>
         <article className="cast-wiki">
           <Link className="news-back" href={post ? `/news/${post}` : "/news"}>← 모집 글</Link>
             <table className="cast-infobox" style={t?.style}>
@@ -75,6 +77,7 @@ export default function CastRecruit({ slug }: { slug: string }) {
               </thead>
               <tbody>
                 {rows.map(([k, v]) => <tr key={k}><th>{k}</th><td>{v}</td></tr>)}
+                <tr><th>지원</th><td><a href={`mailto:${EMAIL}`}>{EMAIL}</a></td></tr>
                 <tr><th>관련 페이지</th><td><Link href={c.href}>프로필</Link> | <Link href={`${c.href}/secret`}>비공개 페이지</Link></td></tr>
               </tbody>
             </table>

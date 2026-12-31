@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EMAIL } from "../data/site";
 export default function Footer() {
   return (
     <footer className="wse-footer">
@@ -9,6 +10,8 @@ export default function Footer() {
         우리의 저녁은, 이제 시작.
         <br />
         <small>WE START EVENING</small>
+        <br />
+        <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       </p>
       <div>
         <Link href="/services">CAST ↗</Link>

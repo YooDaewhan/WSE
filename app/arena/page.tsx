@@ -2,6 +2,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import ArenaCards from "./ArenaCards";
 import ContentRequest from "../components/ContentRequest";
+export const metadata = { title: "아레나 · 시청자 투표", description: "버튜버 대전, 인기투표, 특별 초대석까지. 시청자가 직접 투표로 만드는 WSE 아레나를 만나보세요." };
 export default function Arena() {
   return (
     <div className="wse-site">

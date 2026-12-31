@@ -2,6 +2,7 @@ import Image from "next/image";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Link from "next/link";
+export const metadata = { title: "WSE 소개", description: "WSE(We Start Evening)는 버추얼 크리에이터와 당신의 저녁을 함께하는 스튜디오입니다. 이름의 유래와 우리가 지향하는 가치를 소개합니다." };
 export default function About() {
   return (
     <div className="wse-site">

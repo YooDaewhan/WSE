@@ -2,6 +2,13 @@
 const nextConfig = {
   // 서버(/srv/wse)에는 .next/standalone만 올려서 node server.js로 실행
   output: "standalone",
+  // 시크릿(스포일러)·예전 샘플 글·시안은 검색에 나오지 않게
+  async headers() {
+    return ["/:path*/secret", "/contact/:id", "/:file(preview-.*)"].map((source) => ({
+      source,
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    }));
+  },
   // 같은 와이파이의 폰으로 dev 서버(172.30.1.x)에 붙을 때 JS가 막히지 않게
   allowedDevOrigins: ["172.30.1.*"],
   turbopack: {

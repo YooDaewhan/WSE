@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
+export const metadata = { title: "라이브 멀티뷰", description: "WSE 버추얼 스트리머의 방송을 한 화면에서 함께 볼 수 있는 멀티뷰입니다." };
 export default function Multiview() {
   return (
     <div className="wse-site">

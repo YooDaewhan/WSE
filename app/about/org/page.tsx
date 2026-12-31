@@ -45,6 +45,7 @@ const news = [
   "대표 \"편하게 해~\" 발언에 크루 일동 긴장",
 ];
 
+export const metadata = { title: "조직도", description: "WSE 버추얼 스튜디오의 조직도. 운영 지원팀부터 동아리까지, WSE를 만드는 사람들을 소개합니다." };
 export default function Org() {
   return (
     <div className="wse-site">

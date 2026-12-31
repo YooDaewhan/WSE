@@ -3,6 +3,7 @@ import { useState } from "react";
 import type { CSSProperties } from "react";
 import { Nanum_Pen_Script } from "next/font/google";
 import type { news } from "../data/news";
+import { EMAIL } from "../data/site";
 
 /* 모집요강 전용 레이아웃 — 전봇대 전단지 · 포스트잇 · 영수증. 문장은 news.ts 원문 그대로, 문단 순서로 배치 */
 const pen = Nanum_Pen_Script({
@@ -80,7 +81,7 @@ export default function RecruitGuide({
               onClick={() => setTorn((t) => [...t, i])}
               aria-label="연락처 뜯기"
             >
-              WSE 모집요강 · 접수처 추후 안내
+              {EMAIL}
             </button>
           ))}
         </div>

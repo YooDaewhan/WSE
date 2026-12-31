@@ -6,12 +6,18 @@ import Footer from "../../components/Footer";
 import RecruitGuide from "../../components/RecruitGuide";
 import { news } from "../../data/news";
 import { cast } from "../../data/cast";
+import { EMAIL, JOB_LINE } from "../../data/site";
+/* 본문 속 이메일 주소를 링크로 */
+const mail = (s: string) => s.split(EMAIL).flatMap((t, i) => (i ? [<a key={i} href={`mailto:${EMAIL}`}>{EMAIL}</a>, t] : [t]));
 /* "~~글~~" → 취소선 */
 const strike = (s: string) => s.split("~~").map((t, i) => (i % 2 ? <s key={i}>{t}</s> : t));
 export function generateStaticParams() { return news.map(({ slug }) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  return { title: news.find((entry) => entry.slug === slug)?.title ?? "소식을 찾을 수 없습니다" };
+  const entry = news.find((item) => item.slug === slug);
+  if (!entry) return { title: "소식을 찾을 수 없습니다" };
+  const lead = entry.body[0].replaceAll("~~", "").replace(/\s+/g, " ").slice(0, 90);
+  return { title: entry.title, description: entry.category === "모집" ? `${lead} ${JOB_LINE}` : lead };
 }
 export default async function NewsDetail({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -36,7 +42,7 @@ export default async function NewsDetail({ params }: { params: Promise<{ slug: s
           const [label, text] = paragraph.split(" — ");
           /* "Q. 질문 — A. 답" 문단은 문답 블록으로 */
           if (label.startsWith("Q. ") && text?.startsWith("A. ")) return <section className="news-qa" key={paragraph}><h2><b>Q</b>{label.slice(3)}</h2><p><b>A</b><span>{strike(text.slice(3))}</span></p></section>;
-          return text && /^\S+( \S+)?$/.test(label) ? <p className="news-line" key={paragraph}>{label}: {text}</p> : <p key={paragraph}>{paragraph}</p>;
+          return text && /^\S+( \S+)?$/.test(label) ? <p className="news-line" key={paragraph}>{label}: {mail(text)}</p> : <p key={paragraph}>{paragraph}</p>;
         })}
       {/* 기수 모집 글 — 멤버별 모집 페이지로 가는 카드 */}
       {entry.group && (

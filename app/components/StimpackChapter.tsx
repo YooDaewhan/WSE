@@ -53,6 +53,7 @@ export default function StimpackChapter() {
       <div className="sn-film" aria-hidden="true"><i className="sn-grain" /><i className="sn-scratch" /><i className="sn-vignette" /></div>
       <Header />
       <main id="main" className="sn-main">
+        <h1 className="sr-only">WSE 5기 스팀팩</h1>
         <section className="sn-hero" aria-label="스팀팩" onClick={() => setCount(0)}>
           <div className="sn-topline"><Link href="/services">← 모든 이야기</Link><span>WSE ORIGINAL / 5기</span></div>
           {count > 0 ? (
